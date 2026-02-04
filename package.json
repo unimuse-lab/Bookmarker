@@ -1,0 +1,11 @@
+{
+  "name": "com.unimuse.bookmarker",
+  "version": "1.0.0",
+  "displayName": "Bookmarker",
+  "description": "Asset bookmarking tool for Unity Editor.",
+  "unity": "2022.3",
+  "author": {
+    "name": "UniMuse.lab"
+  },
+  "dependencies": {}
+}
