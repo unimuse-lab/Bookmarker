@@ -14,10 +14,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Create Zip
-        # ルートフォルダを含まずにzip化する魔法のコマンド
-        run: zip -r com.unimuse.b-manager-${{ github.ref_name }}.zip . -x "*.git*" ".github*"
+        run: zip -r com.unimuse.bookmarker-${{ github.ref_name }}.zip . -x "*.git*" ".github*"
 
       - name: Upload Release Asset
         uses: softprops/action-gh-release@v1
         with:
-          files: com.unimuse.b-manager-${{ github.ref_name }}.zip
+          files: com.unimuse.bookmarker-${{ github.ref_name }}.zip
